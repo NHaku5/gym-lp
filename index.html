@@ -6,7 +6,7 @@
   <style>
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
       line-height: 1.6;
       background-color: #f5f7fa;
     }
@@ -14,6 +14,14 @@
     section {
       padding: 60px 20px;
       text-align: center;
+    }
+
+    section:nth-child(even) {
+      background-color: #ffffff;
+    }
+
+    section:nth-child(odd) {
+      background-color: #f5f7fa;
     }
 
     h1{
@@ -27,19 +35,13 @@
     p {
       margin-bottom: 20px;
     }
-
-    /* ボックス */
-    .box {
-      display: flex;
-      
-    }
     
-
     /* ボタン */
     .btn {
       display: inline-block;
       background: linear-gradient(135deg, #007bff, #00c6ff);
       color: white;
+      font-size: 28px;
       padding: 12px 24px;
       border-radius: 30px;
       text-decoration: none;
@@ -57,7 +59,15 @@
       background-size: cover;
       background-position: center;
       color: white;
-      padding: 100px 20px;
+      padding: 180px 20px;
+    }
+
+    .hero h1 {
+      font-size: 64px;
+    }
+    
+    .hero p {
+      font-size: 20px;
     }
 
     /* カード */
@@ -71,7 +81,7 @@
 
     .card {
       background: white;
-      padding: 20px;
+      padding: 30px;
       border-radius: 10px;
       box-shadow: 0 4px 10px rgba(0,0,0,0.1);
       transition: 0.2s;
@@ -134,6 +144,7 @@
     <h2>サービス内容</h2>
     <h2>まずは無料体験から</h2>
     <p>今なら入会金無料キャンペーン実施中</p>
+    <p>だれでも初めはチャレンジャー！</p>
     <a href="#" class="btn">無料体験を予約する</a>
 
     <div class="card-container">
@@ -176,7 +187,7 @@
   </section>
 
   <!-- ⑥ CTA -->
-  <section class="bg-dark">
+  <section>
     <h2>まずは無料体験から</h2>
     <a href="#" class="btn">今すぐ予約</a>
   </section>
